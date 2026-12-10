@@ -1,21 +1,10 @@
 use std::io;
 fn main() {
     let mut input = String::new();
-    io::stdin().read_line(&mut input).unwrap();
+    io::stdin().read_line(&mut input).expect("Error reading the value");
 
-    let input = input.trim().parse().unwrap();
+    let input:i64 = input.trim().parse().expect("Error reading the value");
 
-    let mut result = 0;
-
-    let mut iter = 1;
-    
-    while iter <= input {
-        if iter % 2 == 0 {
-            result += iter;
-        } else {
-            result -= iter;
-        }
-        iter += 1;
-    }
+    let result = if input % 2==0 {input/2} else {-(input+1)/2};
     println!("{}", result);
 }
