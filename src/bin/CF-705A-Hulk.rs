@@ -32,3 +32,16 @@ fn main() {
     result_string += "it";
     println!("{}", result_string);
 }
+
+/* The cleaner code is 
+
+result = String::with_capacity(n * 12);
+result.push_str("I hate");
+for i in 2..n {
+    if i % 2 == 0 {
+    result.push_str(" that I love");
+    } else {
+    result.push_str(" that I hate");
+    }
+result.push_str(" it");
+*/
