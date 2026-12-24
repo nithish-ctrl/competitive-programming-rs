@@ -1,4 +1,4 @@
-use std::{i32::{MAX}, io};
+use std::io;
 fn main(){
     let mut no_tv = String::new();
     io::stdin().read_line(&mut no_tv).unwrap();
